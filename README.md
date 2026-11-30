@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,259 · **Forks**: 162 · **Open issues**: 191 · **Contributors**: 54
+- **Stars**: 8,264 · **Forks**: 162 · **Open issues**: 191 · **Contributors**: 54
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 0 | 4 | 0 | 1 |
-| last60d | 2026-09-30 | 1 | 3 | 0 | 5 | 2 | 7 |
-| 90d | 2026-08-31 | 1 | 5 | 0 | 6 | 2 | 7 |
-| last180d | 2026-06-02 | 3 | 8 | 0 | 11 | 3 | 23 |
-| 360d | 2025-12-04 | 4 | 19 | 1 | 19 | 7 | 91 |
-| last720d | 2024-12-09 | 8 | 40 | 2 | 33 | 11 | 214 |
+| 30d | 2026-10-31 | 0 | 1 | 0 | 2 | 0 | 1 |
+| last60d | 2026-10-01 | 1 | 3 | 0 | 5 | 2 | 7 |
+| 90d | 2026-09-01 | 1 | 5 | 0 | 6 | 2 | 7 |
+| last180d | 2026-06-03 | 3 | 8 | 0 | 11 | 3 | 23 |
+| 360d | 2025-12-05 | 4 | 19 | 1 | 19 | 6 | 91 |
+| last720d | 2024-12-10 | 8 | 40 | 2 | 33 | 11 | 214 |
 
 ## Release assets
 
@@ -75,23 +75,6 @@ Lowest-scoring checks:
 | [xh-v0.26.3-x86_64-pc-windows-msvc.zip](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip) | 4.2 MiB | `native/win/x64` |
 | [xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz) | 4.4 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **126** distros on [repology.org](https://repology.org/project/xh). **34** are ✅ on the latest upstream release, **67** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.26.3` | ✅ latest |
-| Debian 14 | `0.26.3` | ✅ latest |
-| Debian 13 | `0.24.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.1` | ⚠️ outdated |
-| Arch | `0.26.3` | ✅ latest |
-| Homebrew | `0.26.3` | ✅ latest |
-| Nix unstable | `0.26.3` | ✅ latest |
-| Void | `0.26.3` | ✅ latest |
-| Alpine edge | `0.25.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.26.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `xh` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:12:42Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:28:43Z._
