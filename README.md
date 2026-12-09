@@ -18,7 +18,7 @@ Total: **14,797** lines of code across **38** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,885 | 555 | 1,639 | 33 |
+| Rust | 13,885 | 557 | 1,639 | 33 |
 | PowerShell | 220 | 3 | 10 | 2 |
 | Bash | 191 | 0 | 3 | 1 |
 | Elvish | 159 | 0 | 2 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.26.3` (2026-10-21)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 8,326 · **Forks**: 165 · **Open issues**: 191 · **Contributors**: 55
+- **Stars**: 8,370 · **Forks**: 167 · **Open issues**: 191 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 264 · **Open PRs**: 4 · **Closed issues**: 156 · **Open issues**: 35 · **Commits**: 1876
+- **Releases**: 41 · **Merged PRs**: 265 · **Open PRs**: 4 · **Closed issues**: 156 · **Open issues**: 35 · **Commits**: 1878
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 1 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-07 | 1 | 4 | 1 | 5 | 1 | 11 |
-| 90d | 2026-09-07 | 1 | 4 | 1 | 5 | 2 | 11 |
-| last180d | 2026-06-09 | 3 | 9 | 1 | 11 | 3 | 27 |
-| 360d | 2025-12-11 | 4 | 20 | 2 | 19 | 5 | 95 |
-| last720d | 2024-12-16 | 8 | 41 | 3 | 33 | 11 | 219 |
+| 30d | 2026-11-09 | 0 | 2 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-10 | 1 | 5 | 1 | 5 | 0 | 12 |
+| 90d | 2026-09-10 | 1 | 5 | 1 | 5 | 2 | 12 |
+| last180d | 2026-06-12 | 3 | 10 | 1 | 11 | 3 | 28 |
+| 360d | 2025-12-14 | 4 | 20 | 2 | 19 | 5 | 83 |
+| last720d | 2024-12-19 | 8 | 42 | 3 | 32 | 11 | 221 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:22:34Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:23:54Z._
