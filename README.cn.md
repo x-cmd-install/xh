@@ -47,7 +47,7 @@ x install xh
 
 ## 流行度
 
-- **Star**: 8,372 · **Fork**: 167 · **开放 issue**: 191 · **贡献者**: 56
+- **Star**: 8,379 · **Fork**: 169 · **开放 issue**: 191 · **贡献者**: 56
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install xh
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 2 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-11 | 1 | 5 | 1 | 5 | 0 | 12 |
-| 90d | 2026-09-11 | 1 | 5 | 1 | 5 | 2 | 12 |
-| last180d | 2026-06-13 | 3 | 10 | 1 | 11 | 3 | 28 |
-| 360d | 2025-12-15 | 4 | 19 | 2 | 19 | 5 | 83 |
-| last720d | 2024-12-20 | 8 | 42 | 3 | 32 | 11 | 220 |
+| 30d | 2026-11-11 | 0 | 2 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-12 | 1 | 5 | 1 | 5 | 0 | 12 |
+| 90d | 2026-09-12 | 1 | 5 | 1 | 5 | 2 | 12 |
+| last180d | 2026-06-14 | 3 | 10 | 1 | 11 | 3 | 28 |
+| 360d | 2025-12-16 | 4 | 19 | 2 | 19 | 5 | 83 |
+| last720d | 2024-12-21 | 8 | 42 | 3 | 32 | 11 | 220 |
 
 ## Release 资产
 
@@ -75,23 +75,6 @@ x install xh
 | [xh-v0.26.3-x86_64-pc-windows-msvc.zip](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip) | 4.2 MiB | `native/win/x64` |
 | [xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz) | 4.4 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/xh) 上共有 **126** 个发行版报告此项目。**34** 个 ✅ 已是最新上游版本，**67** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.26.3` | ✅ latest |
-| Debian 14 | `0.26.3` | ✅ latest |
-| Debian 13 | `0.24.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.1` | ⚠️ outdated |
-| Arch | `0.26.3` | ✅ latest |
-| Homebrew | `0.26.3` | ✅ latest |
-| Nix unstable | `0.26.3` | ✅ latest |
-| Void | `0.26.3` | ✅ latest |
-| Alpine edge | `0.25.3` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.26.3` | ✅ latest |
-
 ## 改进这些数据
 
 xh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `xh` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +84,4 @@ xh 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T14:31:01Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:12:16Z._
