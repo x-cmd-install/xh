@@ -26,13 +26,13 @@ Total: **14,797** lines of code across **38** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.2 / 10**
+Overall score: **4.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 8/19 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,374 · **Forks**: 168 · **Open issues**: 191 · **Contributors**: 56
+- **Stars**: 8,380 · **Forks**: 168 · **Open issues**: 191 · **Contributors**: 56
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-14 | 1 | 5 | 1 | 5 | 0 | 12 |
-| 90d | 2026-09-14 | 1 | 5 | 1 | 5 | 2 | 12 |
-| last180d | 2026-06-16 | 3 | 10 | 1 | 11 | 3 | 21 |
-| 360d | 2025-12-18 | 3 | 18 | 2 | 19 | 5 | 79 |
-| last720d | 2024-12-23 | 8 | 42 | 3 | 32 | 11 | 220 |
+| 30d | 2026-11-14 | 0 | 2 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-15 | 1 | 5 | 1 | 5 | 0 | 12 |
+| 90d | 2026-09-15 | 1 | 5 | 1 | 5 | 2 | 12 |
+| last180d | 2026-06-17 | 3 | 10 | 1 | 11 | 3 | 21 |
+| 360d | 2025-12-19 | 3 | 18 | 2 | 19 | 5 | 79 |
+| last720d | 2024-12-24 | 8 | 42 | 3 | 32 | 11 | 220 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:19:18Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:15:44Z._
