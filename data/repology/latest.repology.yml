@@ -1,27 +1,30 @@
-- repo: wakemeops
-  subrepo: terminal
+- repo: pkgsrc_2026_3
+  srcname: www/xh
   binname: xh
-  visiblename: xh
-  version: 0.15.0
-  origversion: 0.15.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q105529768
-  visiblename: xh
-  version: 0.26.3
+  visiblename: www/xh
+  version: 0.26.2
   origversion: null
-  status: newest
-  summary: command-line HTTP client
-  licenses:
-    - MIT License
+  status: outdated
+  summary: Friendly and fast tool for sending HTTP requests
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
 - repo: wakemeops
   subrepo: terminal
   binname: xh
   visiblename: xh
-  version: 0.18.0
-  origversion: 0.18.0-1~ops2deb
+  version: 0.19.4
+  origversion: 0.19.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.19.3
+  origversion: 0.19.3-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -324,15 +327,6 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: xh
-  visiblename: xh
-  version: 0.17.0
-  origversion: 0.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_22
   subrepo: community
   srcname: xh
@@ -593,6 +587,18 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
+- repo: pkgsrc_2026_2
+  srcname: www/xh
+  binname: xh
+  visiblename: www/xh
+  version: 0.25.3
+  origversion: null
+  status: outdated
+  summary: Friendly and fast tool for sending HTTP requests
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - www
 - repo: alpine_edge
   subrepo: community
   srcname: xh
@@ -788,32 +794,6 @@
     - xh
   visiblename: rust-xh
   version: 0.26.3
-  origversion: 0.26.3-3
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: pkgsrc_2026_3
-  srcname: www/xh
-  binname: xh
-  visiblename: www/xh
-  version: 0.26.2
-  origversion: null
-  status: outdated
-  summary: Friendly and fast tool for sending HTTP requests
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - www
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: rust-xh
-  binnames:
-    - xh
-  visiblename: rust-xh
-  version: 0.26.3
   origversion: 0.26.3-4
   status: newest
   maintainers:
@@ -947,15 +927,6 @@
     - Unicode-DFS-2016
   categories:
     - net-misc
-- repo: wakemeops
-  subrepo: terminal
-  binname: xh
-  visiblename: xh
-  version: 0.16.1
-  origversion: 0.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: liguros_develop
   srcname: net-misc/xh
   visiblename: net-misc/xh
@@ -1155,20 +1126,6 @@
   categories:
     - Development/Tools/Other
 - repo: parrot
-  subrepo: parrot/main
-  srcname: rust-xh
-  binnames:
-    - xh
-  visiblename: rust-xh
-  version: 0.24.0
-  origversion: 0.24.0-1
-  status: outdated
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot-updates/main
   srcname: rust-xh
   binnames:
@@ -1182,18 +1139,20 @@
     - ncts@debian.org
   categories:
     - misc
-- repo: pkgsrc_2026_2
-  srcname: www/xh
-  binname: xh
-  visiblename: www/xh
-  version: 0.25.3
-  origversion: null
+- repo: parrot
+  subrepo: parrot/main
+  srcname: rust-xh
+  binnames:
+    - xh
+  visiblename: rust-xh
+  version: 0.24.0
+  origversion: 0.24.0-1
   status: outdated
-  summary: Friendly and fast tool for sending HTTP requests
   maintainers:
-    - pkgsrc-users@netbsd.org
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - ncts@debian.org
   categories:
-    - www
+    - misc
 - repo: pkgsrc_current
   srcname: www/xh
   binname: xh
@@ -1267,15 +1226,6 @@
     - MIT
   categories:
     - Networking/WWW
-- repo: wakemeops
-  subrepo: terminal
-  binname: xh
-  visiblename: xh
-  version: 0.16.0
-  origversion: 0.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: rosa_13
   subrepo: contrib/release
   srcname: xh
@@ -1396,20 +1346,6 @@
     - universe/misc
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
-  srcname: rust-xh
-  binnames:
-    - xh
-  visiblename: rust-xh
-  version: 0.26.3
-  origversion: 0.26.3-3
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - ncts@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04_proposed
-  subrepo: tenacious-proposed/universe
   srcname: rust-xh
   binnames:
     - xh
@@ -1556,26 +1492,62 @@
   subrepo: terminal
   binname: xh
   visiblename: xh
-  version: 0.19.4
-  origversion: 0.19.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: xh
-  visiblename: xh
-  version: 0.19.3
-  origversion: 0.19.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: xh
-  visiblename: xh
   version: 0.19.2
   origversion: 0.19.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.18.0
+  origversion: 0.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.17.0
+  origversion: 0.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.16.1
+  origversion: 0.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.16.0
+  origversion: 0.16.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: xh
+  visiblename: xh
+  version: 0.15.0
+  origversion: 0.15.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q105529768
+  visiblename: xh
+  version: 0.26.3
+  origversion: null
+  status: newest
+  summary: command-line HTTP client
+  licenses:
+    - MIT License
