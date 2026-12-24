@@ -14,11 +14,11 @@ x install xh
 
 ## Code insight
 
-Total: **14,796** lines of code across **38** files in the top 5 languages.
+Total: **14,803** lines of code across **38** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,885 | 557 | 1,639 | 33 |
+| Rust | 13,891 | 558 | 1,638 | 33 |
 | PowerShell | 220 | 3 | 10 | 2 |
 | Bash | 191 | 0 | 3 | 1 |
 | Elvish | 159 | 0 | 2 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.26.3` (2026-10-21)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 8,330 · **Forks**: 170 · **Open issues**: 191 · **Contributors**: 56
+- **Stars**: 8,330 · **Forks**: 169 · **Open issues**: 192 · **Contributors**: 56
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 266 · **Open PRs**: 3 · **Closed issues**: 156 · **Open issues**: 35 · **Commits**: 1887
+- **Releases**: 41 · **Merged PRs**: 267 · **Open PRs**: 4 · **Closed issues**: 156 · **Open issues**: 36 · **Commits**: 1896
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 3 | 0 | 0 | 0 | 13 |
-| last60d | 2026-10-24 | 0 | 5 | 0 | 4 | 0 | 16 |
-| 90d | 2026-09-24 | 1 | 6 | 0 | 5 | 2 | 20 |
-| last180d | 2026-06-26 | 2 | 10 | 0 | 10 | 3 | 29 |
-| 360d | 2025-12-28 | 3 | 18 | 1 | 19 | 5 | 84 |
-| last720d | 2025-01-02 | 8 | 40 | 2 | 32 | 11 | 227 |
+| 30d | 2026-11-24 | 0 | 4 | 1 | 0 | 1 | 21 |
+| last60d | 2026-10-25 | 0 | 6 | 1 | 4 | 1 | 24 |
+| 90d | 2026-09-25 | 1 | 7 | 1 | 5 | 3 | 28 |
+| last180d | 2026-06-27 | 2 | 11 | 1 | 10 | 4 | 37 |
+| 360d | 2025-12-29 | 3 | 19 | 2 | 19 | 6 | 92 |
+| last720d | 2025-01-03 | 7 | 41 | 3 | 32 | 12 | 230 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:52:16Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:55:33Z._
