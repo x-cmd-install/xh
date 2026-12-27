@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.26.3` (2026-10-21)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-26
 - **Assets in release**: 6
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 267 · **Open PRs**: 4 · **Closed issues**: 156 · **Open issues**: 36 · **Commits**: 1896
+- **Releases**: 41 · **Merged PRs**: 268 · **Open PRs**: 3 · **Closed issues**: 156 · **Open issues**: 36 · **Commits**: 1899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 4 | 1 | 0 | 1 | 21 |
-| last60d | 2026-10-27 | 0 | 6 | 1 | 4 | 1 | 24 |
-| 90d | 2026-09-27 | 1 | 7 | 1 | 5 | 3 | 28 |
-| last180d | 2026-06-29 | 2 | 11 | 1 | 10 | 4 | 37 |
-| 360d | 2025-12-31 | 3 | 19 | 2 | 19 | 6 | 92 |
-| last720d | 2025-01-05 | 7 | 40 | 3 | 32 | 12 | 230 |
+| 30d | 2026-11-27 | 0 | 5 | 0 | 0 | 1 | 20 |
+| last60d | 2026-10-28 | 0 | 7 | 0 | 4 | 1 | 24 |
+| 90d | 2026-09-28 | 1 | 8 | 0 | 5 | 3 | 29 |
+| last180d | 2026-06-30 | 2 | 12 | 0 | 10 | 4 | 38 |
+| 360d | 2026-01-01 | 3 | 20 | 1 | 19 | 6 | 92 |
+| last720d | 2025-01-06 | 7 | 41 | 2 | 32 | 12 | 233 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:50:07Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:40Z._
