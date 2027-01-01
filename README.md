@@ -41,39 +41,39 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.26.3` (2026-10-21)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.26.4` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 8,340 · **Forks**: 171 · **Open issues**: 194 · **Contributors**: 57
+- **Stars**: 8,343 · **Forks**: 171 · **Open issues**: 194 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 41 · **Merged PRs**: 273 · **Open PRs**: 3 · **Closed issues**: 160 · **Open issues**: 34 · **Commits**: 1912
+- **Releases**: 42 · **Merged PRs**: 273 · **Open PRs**: 3 · **Closed issues**: 160 · **Open issues**: 34 · **Commits**: 1916
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 10 | 0 | 3 | 0 | 28 |
-| last60d | 2026-11-01 | 0 | 11 | 0 | 5 | 0 | 32 |
-| 90d | 2026-10-02 | 1 | 13 | 0 | 8 | 2 | 37 |
-| last180d | 2026-07-04 | 2 | 17 | 0 | 14 | 2 | 46 |
-| 360d | 2026-01-05 | 3 | 25 | 1 | 23 | 4 | 100 |
-| last720d | 2025-01-10 | 7 | 46 | 2 | 34 | 10 | 245 |
+| 30d | 2026-12-02 | 1 | 9 | 0 | 3 | 0 | 32 |
+| last60d | 2026-11-02 | 1 | 11 | 0 | 5 | 0 | 36 |
+| 90d | 2026-10-03 | 2 | 13 | 0 | 8 | 2 | 41 |
+| last180d | 2026-07-05 | 3 | 17 | 0 | 14 | 2 | 50 |
+| 360d | 2026-01-06 | 4 | 25 | 1 | 23 | 4 | 104 |
+| last720d | 2025-01-11 | 8 | 46 | 2 | 34 | 10 | 249 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [xh-v0.26.3-aarch64-apple-darwin.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-aarch64-apple-darwin.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
-| [xh-v0.26.3-aarch64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-aarch64-unknown-linux-musl.tar.gz) | 4.1 MiB | `native/linux/arm64/musl` |
-| [xh-v0.26.3-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-arm-unknown-linux-gnueabihf.tar.gz) | 3.8 MiB | `native/linux/arm/glibc` |
-| [xh-v0.26.3-x86_64-apple-darwin.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
-| [xh-v0.26.3-x86_64-pc-windows-msvc.zip](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-pc-windows-msvc.zip) | 4.2 MiB | `native/win/x64` |
-| [xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.3/xh-v0.26.3-x86_64-unknown-linux-musl.tar.gz) | 4.4 MiB | `native/linux/x64/musl` |
+| [xh-v0.26.4-aarch64-apple-darwin.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-apple-darwin.tar.gz) | 4.0 MiB | `native/darwin/arm64` |
+| [xh-v0.26.4-aarch64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-aarch64-unknown-linux-musl.tar.gz) | 4.0 MiB | `native/linux/arm64/musl` |
+| [xh-v0.26.4-arm-unknown-linux-gnueabihf.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-arm-unknown-linux-gnueabihf.tar.gz) | 3.7 MiB | `native/linux/arm/glibc` |
+| [xh-v0.26.4-x86_64-apple-darwin.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-apple-darwin.tar.gz) | 4.3 MiB | `native/darwin/x64` |
+| [xh-v0.26.4-x86_64-pc-windows-msvc.zip](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-pc-windows-msvc.zip) | 4.2 MiB | `native/win/x64` |
+| [xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz](https://github.com/ducaale/xh/releases/download/v0.26.4/xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz) | 4.4 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:04:49Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:38:05Z._
