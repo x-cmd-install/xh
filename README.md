@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 9 | 0 | 3 | 0 | 32 |
-| last60d | 2026-11-02 | 1 | 11 | 0 | 5 | 0 | 36 |
-| 90d | 2026-10-03 | 2 | 13 | 0 | 8 | 2 | 41 |
-| last180d | 2026-07-05 | 3 | 17 | 0 | 14 | 2 | 50 |
-| 360d | 2026-01-06 | 4 | 25 | 1 | 23 | 4 | 104 |
-| last720d | 2025-01-11 | 8 | 46 | 2 | 34 | 10 | 249 |
+| 30d | 2026-12-03 | 1 | 8 | 0 | 3 | 0 | 32 |
+| last60d | 2026-11-03 | 1 | 11 | 0 | 5 | 0 | 36 |
+| 90d | 2026-10-04 | 2 | 13 | 0 | 8 | 2 | 41 |
+| last180d | 2026-07-06 | 3 | 17 | 0 | 14 | 2 | 50 |
+| 360d | 2026-01-07 | 4 | 25 | 1 | 22 | 4 | 104 |
+| last720d | 2025-01-12 | 8 | 46 | 2 | 34 | 10 | 245 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for xh lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:38:05Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:59:51Z._
