@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.26.4"
   latestRelease: "v0.26.4"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:37:42Z
+  collectedAt: 2027-01-02T05:59:30Z
 timeline:
   created: 2020-09-10
   lastCommit: 2026-12-31
@@ -31,15 +31,15 @@ language:
 totalBytes: 589473
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 9
+    mergedPR: 8
     openPR: 0
     closedIssue: 3
     openIssue: 0
     commit: 32
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 11
     openPR: 0
@@ -47,7 +47,7 @@ recent:
     openIssue: 0
     commit: 36
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 2
     mergedPR: 13
     openPR: 0
@@ -55,7 +55,7 @@ recent:
     openIssue: 2
     commit: 41
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 3
     mergedPR: 17
     openPR: 0
@@ -63,21 +63,21 @@ recent:
     openIssue: 2
     commit: 50
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 4
     mergedPR: 25
     openPR: 1
-    closedIssue: 23
+    closedIssue: 22
     openIssue: 4
     commit: 104
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 8
     mergedPR: 46
     openPR: 2
     closedIssue: 34
     openIssue: 10
-    commit: 249
+    commit: 245
 total:
   release: 42
   mergedPR: 273
@@ -87,7 +87,7 @@ total:
   commit: 1916
 ---
 path: /home/runner/.x-repo/github.com/ducaale/xh
-collectedAt: 2027-01-01T06:37:43Z
+collectedAt: 2027-01-02T05:59:31Z
 loc:
   Rust:
     code: 13899
@@ -243,4 +243,4 @@ checks:
     details:
       - 'Warn: 0 commits out of 25 are checked with a SAST tool'
 ---
-{"id":505546850,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOEY4I3c4eIghi","tag_name":"v0.26.4","target_commitish":"master","name":"v0.26.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T15:33:52Z","updated_at":"2026-12-31T15:53:32Z","published_at":"2026-12-31T15:53:32Z","assets":[{"id":978874858,"node_id":"RA_kwDOEY4I3c46WHHq","name":"xh-v0.26.4-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4211368,"digest":"sha256:1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68","download_count":41,"created_at":"2026-12-31T15:49:25Z","updated_at":"2026-12-31T15:49:32Z"},{"id":978873817,"node_id":"RA_kwDOEY4I3c46WG3Z","name":"xh-v0.26.4-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4240619,"digest":"sha256:e6f00c36412c53e41d066a334751b62ff74a63801ca0afa451423d52e4e2dd01","download_count":53,"created_at":"2026-12-31T15:49:10Z","updated_at":"2026-12-31T15:49:17Z"},{"id":978874097,"node_id":"RA_kwDOEY4I3c46WG7x","name":"xh-v0.26.4-arm-unknown-linux-gnueabihf.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":3905687,"digest":"sha256:f7fee9bccf2d72706f97033c0dc02c8c4d615a7486053304695764404d18d00b","download_count":10,"created_at":"2026-12-31T15:49:15Z","updated_at":"2026-12-31T15:49:22Z"},{"id":978886567,"node_id":"RA_kwDOEY4I3c46WJ-n","name":"xh-v0.26.4-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4481833,"digest":"sha256:633979708bda3379a0947c222effa39308bae0f0bb6815579c7b4ffdc5929531","download_count":22,"created_at":"2026-12-31T15:52:02Z","updated_at":"2026-12-31T15:52:10Z"},{"id":978880447,"node_id":"RA_kwDOEY4I3c46WIe_","name":"xh-v0.26.4-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":4408915,"digest":"sha256:9b2e46097c61f364b25049642638009f9fc7bde6e1bab7e48bf42cfbd57fe6cf","download_count":257,"created_at":"2026-12-31T15:50:43Z","updated_at":"2026-12-31T15:50:45Z"},{"id":978870920,"node_id":"RA_kwDOEY4I3c46WGKI","name":"xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4612764,"digest":"sha256:9c5a7e80b07585c74a4447f6729946c14cabcc23acdcf7106ca305e812b56bc9","download_count":210,"created_at":"2026-12-31T15:48:31Z","updated_at":"2026-12-31T15:48:32Z"}],"body":"### Security fixes\r\n- Upgrade rustls to v0.23.48 to prefer post-quantum key exchange, see #532 (@ducaale)\r\n- Upgrade ruzstd to v0.9, see #530 (@ducaale)\r\n\r\n### Bug fixes\r\n- Fix digest auth for non-GET methods and query parameters, see #507 (@chinmayp995)\r\n- Fix subtract overflow error from `--max-redirects=0`, see #536 (@ELNtEL)\r\n- Fix nushell expecting URL after `--generate`, see #538 (@ELNtEL)\r\n\r\n### Other\r\n- Upgrade to chardetng v1, see #523 (@bgermann)\r\n- Upgrade to http v1.6, see #537 (@ELNtEL)\r\n- Remove humantime dependency, see #539 (@ELNtEL)\r\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":4}
+{"id":505546850,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOEY4I3c4eIghi","tag_name":"v0.26.4","target_commitish":"master","name":"v0.26.4","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T15:33:52Z","updated_at":"2026-12-31T15:53:32Z","published_at":"2026-12-31T15:53:32Z","assets":[{"id":978874858,"node_id":"RA_kwDOEY4I3c46WHHq","name":"xh-v0.26.4-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4211368,"digest":"sha256:1547ec794126a1a81f17eeb3210026a4f01c31c1605cd180b0c6964568869d68","download_count":131,"created_at":"2026-12-31T15:49:25Z","updated_at":"2026-12-31T15:49:32Z"},{"id":978873817,"node_id":"RA_kwDOEY4I3c46WG3Z","name":"xh-v0.26.4-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4240619,"digest":"sha256:e6f00c36412c53e41d066a334751b62ff74a63801ca0afa451423d52e4e2dd01","download_count":124,"created_at":"2026-12-31T15:49:10Z","updated_at":"2026-12-31T15:49:17Z"},{"id":978874097,"node_id":"RA_kwDOEY4I3c46WG7x","name":"xh-v0.26.4-arm-unknown-linux-gnueabihf.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":3905687,"digest":"sha256:f7fee9bccf2d72706f97033c0dc02c8c4d615a7486053304695764404d18d00b","download_count":14,"created_at":"2026-12-31T15:49:15Z","updated_at":"2026-12-31T15:49:22Z"},{"id":978886567,"node_id":"RA_kwDOEY4I3c46WJ-n","name":"xh-v0.26.4-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4481833,"digest":"sha256:633979708bda3379a0947c222effa39308bae0f0bb6815579c7b4ffdc5929531","download_count":59,"created_at":"2026-12-31T15:52:02Z","updated_at":"2026-12-31T15:52:10Z"},{"id":978880447,"node_id":"RA_kwDOEY4I3c46WIe_","name":"xh-v0.26.4-x86_64-pc-windows-msvc.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":4408915,"digest":"sha256:9b2e46097c61f364b25049642638009f9fc7bde6e1bab7e48bf42cfbd57fe6cf","download_count":620,"created_at":"2026-12-31T15:50:43Z","updated_at":"2026-12-31T15:50:45Z"},{"id":978870920,"node_id":"RA_kwDOEY4I3c46WGKI","name":"xh-v0.26.4-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4612764,"digest":"sha256:9c5a7e80b07585c74a4447f6729946c14cabcc23acdcf7106ca305e812b56bc9","download_count":642,"created_at":"2026-12-31T15:48:31Z","updated_at":"2026-12-31T15:48:32Z"}],"body":"### Security fixes\r\n- Upgrade rustls to v0.23.48 to prefer post-quantum key exchange, see #532 (@ducaale)\r\n- Upgrade ruzstd to v0.9, see #530 (@ducaale)\r\n\r\n### Bug fixes\r\n- Fix digest auth for non-GET methods and query parameters, see #507 (@chinmayp995)\r\n- Fix subtract overflow error from `--max-redirects=0`, see #536 (@ELNtEL)\r\n- Fix nushell expecting URL after `--generate`, see #538 (@ELNtEL)\r\n\r\n### Other\r\n- Upgrade to chardetng v1, see #523 (@bgermann)\r\n- Upgrade to http v1.6, see #537 (@ELNtEL)\r\n- Remove humantime dependency, see #539 (@ELNtEL)\r\n","reactions":{"total_count":1,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0},"mentions_count":4}
